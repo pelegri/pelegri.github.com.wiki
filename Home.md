@@ -1,6 +1,11 @@
-# Wiki - The Appendum
+---
+title: Wiki Appendum
+layout: default
+---
 
-This is a Wiki to complement my home pages...
+# Wiki - The Appendum 2
+
+This is a Wiki to complement my home pages - mumble - ...
 
 * Testing, testing...
 * And yet more testing.
