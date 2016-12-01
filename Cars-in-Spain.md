@@ -19,7 +19,7 @@
 * [[Nissan Pulsar]]
 
 ### Peugeot
-* [[Peugeot 2008 y 208]]
+* [[Peugeot 2008 - 208]]
 
 ### SEAT
 * ?? -
