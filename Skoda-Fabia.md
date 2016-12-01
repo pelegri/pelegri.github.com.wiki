@@ -1,0 +1,35 @@
+Part of Group VW.  Roughly equivalent to a VW Polo
+
+![Skoda Fabia](https://www.flickr.com/photos/42919418@N03/30525199194/in/album-72157673288827664/)
+
+# Models
+Fabia 5 door and Fabia Combi.  Redesigned in 2016. 
+
+# Motors
+Several TSI (turbo) and TDI (turbo diesel).
+
+* Model evaluated
+1.2 TSI - Turbo gas with direct injection.  110CV - 81kW.  EU6 emision.
+
+# Transmission
+7 speed DSG ( [Direct Shift Gearbox](https://en.wikipedia.org/wiki/Direct-shift_gearbox) )
+
+# General
+* Weight = 1.154 Kg
+* Cx = 0.32
+
+
+# Safety
+* Speed limiter
+* ESC
+* Fatigue (optional)
+* Front Asistant EBS
+ * warning and active braking
+* 6 airbags
+
+NCAP [link](http://www.euroncap.com/en/results/skoda/fabia/7892) - this is the 2014 model; I think there may have been a small update since but it is very good.
+
+# PVP - Precio de Venta Al Publico
+Recommended but each distributor can close the price
+
+* 
