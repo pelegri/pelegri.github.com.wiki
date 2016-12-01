@@ -19,7 +19,7 @@
 * [[Nissan Pulsar]]
 
 ### Peugeot
-* [[Peugeot 2008]]
+* [[Peugeot 2008 y 208]]
 
 ### SEAT
 * ?? -
@@ -30,4 +30,4 @@
 * Clio - automatics are only for high end
 
 ### Honda
-[[Honda Jazz]]
+* [[Honda Jazz]]
