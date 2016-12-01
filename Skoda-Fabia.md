@@ -27,7 +27,7 @@ Several TSI (turbo) and TDI (turbo diesel).
  * warning and active braking
 * 6 airbags
 
-NCAP [link](http://www.euroncap.com/en/results/skoda/fabia/7892) - this is the 2014 model; I think there may have been a small update since but it is very good.
+NCAP [link](http://www.euroncap.com/en/results/skoda/fabia/7892) - this is the 2014 model; I think there may have been a small update since but it is very good.  Press Relese is [here](https://media.skoda-auto.com/en/_layouts/Skoda.PRPortal/pressrelease.aspx?ID=760).
 
 # PVP - Precio de Venta Al Publico
 Recommended but each distributor can close the price
