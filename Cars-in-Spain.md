@@ -11,8 +11,8 @@
 
 ### Toyota
 * Aygo - City car
-* Yaris
-* Auris
+* Yaris - Yaris 100, Multidrive S, min is EUR 14,750 (with financing?)
+* Auris - CVT only on Hybrid (min is EUR 18,500, with financing?)
 
 ### Nissan
 * Juke - Only manuals
@@ -22,9 +22,10 @@
 * [[Peugeot 2008 - 208]]
 
 ### SEAT
-* ?? -
+* ?? - nothing in the range
 
 ### Dacia
+* Looked old
 
 ### Renault
 * Clio - automatics are only for high end
