@@ -4,5 +4,7 @@ Cheapest automatic is Pulsar Acenta, 85kW (115CV), "from 16,625 EUR" (w/ purchas
 
 # Safety
 * ABS - Anti-blocking system
-* EBD - Electronic 
+* EBD - Electronic Brake Distribution
 * ESP - stability
+
+seems "old platform" to me, plus expensive.
