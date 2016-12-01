@@ -1,5 +1,5 @@
 ## Parameters
-* Motor: Gas, minimum 110CV
+* Motor: Gas, minimum 100CV
 * Transmission: Automatic
 * Safety: See [[Car Safety]]
 * (Optional) Stance: SUV-like
@@ -20,11 +20,12 @@
 * [[Peugeot 2008]]
 
 ### SEAT
-* ??
+* ?? -
 
 ### Dacia
 
 ### Renault
+* Clio - automatics are only for high end
 
 ### Honda
 [[Honda Jazz]]
