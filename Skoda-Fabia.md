@@ -1,6 +1,6 @@
 Part of Group VW.  Roughly equivalent to a VW Polo.
 
-Picture [here](https://www.flickr.com/photos/42919418@N03/30525199194/in/album-72157673288827664/).  Specs [here](https://www.flickr.com/photos/42919418@N03/31311414656/in/album-72157673288827664/). Press releases [here](https://media.skoda-auto.com/en/_layouts/Skoda.PRPortal/pressreleases.aspx?scope=APV&Category=0&Refiners=2).
+Picture [here](https://www.flickr.com/photos/42919418@N03/30525199194/in/album-72157673288827664/).  Specs [here](https://www.flickr.com/photos/42919418@N03/31311414656/in/album-72157673288827664/). Press releases [here](https://media.skoda-auto.com/en/_layouts/Skoda.PRPortal/pressreleases.aspx?scope=APV&Category=0&Refiners=2). Skoda Fabia is [JD Powers Best Small Car](https://media.skoda-auto.com/en/_layouts/Skoda.PRPortal/pressrelease.aspx?ID=1052)
 
 # Models
 Fabia 5 door and Fabia Combi.  Redesigned for model year 2015, including new EU6 engines.
