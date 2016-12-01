@@ -10,10 +10,12 @@
 * [[Skoda Fabia]]
 
 ### Toyota
+* Aygo - City car
 * Yaris
 * Auris
 
 ### Nissan
+* Juke - Only manuals
 * [[Nissan Pulsar]]
 
 ### Peugeot
