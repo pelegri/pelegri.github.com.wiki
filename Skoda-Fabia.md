@@ -1,6 +1,6 @@
-Part of Group VW.  Roughly equivalent to a VW Polo
+Part of Group VW.  Roughly equivalent to a VW Polo.
 
-![Skoda Fabia](https://www.flickr.com/photos/42919418@N03/30525199194/in/album-72157673288827664/)
+Picture [here](https://www.flickr.com/photos/42919418@N03/30525199194/in/album-72157673288827664/).  Specs [here](https://www.flickr.com/photos/42919418@N03/31311414656/in/album-72157673288827664/).
 
 # Models
 Fabia 5 door and Fabia Combi.  Redesigned in 2016. 
@@ -32,4 +32,8 @@ NCAP [link](http://www.euroncap.com/en/results/skoda/fabia/7892) - this is the 2
 # PVP - Precio de Venta Al Publico
 Recommended but each distributor can close the price
 
-* 
+* With Financing: 13,800 EUR (8.5% interest)
+* Without (cash): 16,370 EUR
+
+# Retailer
+AUtocam @ Vilafranca
