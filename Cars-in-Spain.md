@@ -8,3 +8,23 @@
 
 ### VW Group
 * [[Skoda Fabia]]
+
+### Toyota
+* Yaris
+* Auris
+
+### Nissan
+* [[Nissan Pulsar]]
+
+### Peugeot
+* [[Peugeot 2008]]
+
+### SEAT
+* ??
+
+### Dacia
+
+### Renault
+
+### Honda
+[[Honda Jazz]]
